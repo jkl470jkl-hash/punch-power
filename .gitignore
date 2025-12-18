@@ -1,0 +1,19 @@
+# 运行时生成的临时文件
+launcher.html
+boot-time.txt
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 备份文件
+*.bak
+*.backup
+
